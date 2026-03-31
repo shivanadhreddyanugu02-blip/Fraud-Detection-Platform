@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.env
+*.log
+data/raw/
+data/processed/
+artifacts/
+ml_model/__pycache__/
+data_processing/__pycache__/

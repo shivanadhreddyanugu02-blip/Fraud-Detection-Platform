@@ -1,0 +1,9 @@
+Fraud investigation guidance:
+High-value transactions that are significantly above a customer's historical average should be reviewed.
+Transactions performed late at night may indicate elevated risk when combined with other unusual signals.
+Multiple failed login attempts before a transaction can suggest account takeover behavior.
+International transactions can be valid, but they are higher risk when paired with device changes or unusual distance.
+High-risk merchant categories such as gaming, jewelry, and cash withdrawal should receive closer review.
+High transaction velocity within 24 hours may indicate card testing or rapid fraud activity.
+Long distance from the customer's usual location can be suspicious, especially for card-present transactions.
+Newer accounts usually require additional monitoring because their historical behavior is limited.
